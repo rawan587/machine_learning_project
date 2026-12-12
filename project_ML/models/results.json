@@ -1,0 +1,230 @@
+{
+  "cv_and_test_table": [
+    {
+      "Model": "Gradient Boosting (log price, tuned)",
+      "CV MAE (EGP)": 209937.7751,
+      "MAE std": 8695.9876,
+      "CV RMSE (EGP)": 776652.9063,
+      "CV R2": 0.8148,
+      "CV MdAPE": 0.0982,
+      "Fit time (s)": 12.1808,
+      "Test MAE (EGP)": 213289.7389,
+      "Test RMSE (EGP)": 801158.5602,
+      "Test R2": 0.8196,
+      "Test MdAPE": 0.0964
+    },
+    {
+      "Model": "Linear Regression (log price)",
+      "CV MAE (EGP)": 237631.2894,
+      "MAE std": 8288.2735,
+      "CV RMSE (EGP)": 899936.1521,
+      "CV R2": 0.7549,
+      "CV MdAPE": 0.1067,
+      "Fit time (s)": 0.26,
+      "Test MAE (EGP)": 244204.4456,
+      "Test RMSE (EGP)": 938123.6485,
+      "Test R2": 0.7527,
+      "Test MdAPE": 0.1049
+    },
+    {
+      "Model": "Random Forest (log price, tuned)",
+      "CV MAE (EGP)": 273279.4208,
+      "MAE std": 8304.8977,
+      "CV RMSE (EGP)": 875829.108,
+      "CV R2": 0.768,
+      "CV MdAPE": 0.143,
+      "Fit time (s)": 47.4619,
+      "Test MAE (EGP)": 278646.5175,
+      "Test RMSE (EGP)": 882344.9904,
+      "Test R2": 0.7812,
+      "Test MdAPE": 0.1413
+    },
+    {
+      "Model": "Random Forest (log price)",
+      "CV MAE (EGP)": 282327.4022,
+      "MAE std": 8041.9812,
+      "CV RMSE (EGP)": 889264.5135,
+      "CV R2": 0.7611,
+      "CV MdAPE": 0.149,
+      "Fit time (s)": 41.7731,
+      "Test MAE (EGP)": 287423.0186,
+      "Test RMSE (EGP)": 893021.2122,
+      "Test R2": 0.7759,
+      "Test MdAPE": 0.1467
+    },
+    {
+      "Model": "KNN (log price)",
+      "CV MAE (EGP)": 284186.2371,
+      "MAE std": 9025.0945,
+      "CV RMSE (EGP)": 924466.1196,
+      "CV R2": 0.7421,
+      "CV MdAPE": 0.1238,
+      "Fit time (s)": 0.1176,
+      "Test MAE (EGP)": 284068.7418,
+      "Test RMSE (EGP)": 966809.515,
+      "Test R2": 0.7373,
+      "Test MdAPE": 0.1148
+    },
+    {
+      "Model": "Extra Trees (log price)",
+      "CV MAE (EGP)": 289770.0443,
+      "MAE std": 4913.58,
+      "CV RMSE (EGP)": 913838.7728,
+      "CV R2": 0.7486,
+      "CV MdAPE": 0.1501,
+      "Fit time (s)": 41.019,
+      "Test MAE (EGP)": 291334.4093,
+      "Test RMSE (EGP)": 892883.1544,
+      "Test R2": 0.776,
+      "Test MdAPE": 0.1478
+    },
+    {
+      "Model": "Gradient Boosting (log price)",
+      "CV MAE (EGP)": 387152.5804,
+      "MAE std": 8833.9315,
+      "CV RMSE (EGP)": 1134679.314,
+      "CV R2": 0.6152,
+      "CV MdAPE": 0.2022,
+      "Fit time (s)": 2.3002,
+      "Test MAE (EGP)": 397955.2647,
+      "Test RMSE (EGP)": 1181175.5642,
+      "Test R2": 0.608,
+      "Test MdAPE": 0.2058
+    },
+    {
+      "Model": "Decision Tree",
+      "CV MAE (EGP)": 399775.2141,
+      "MAE std": 8534.0235,
+      "CV RMSE (EGP)": 1008925.2762,
+      "CV R2": 0.6945,
+      "CV MdAPE": 0.2376,
+      "Fit time (s)": 0.3083,
+      "Test MAE (EGP)": 397993.8002,
+      "Test RMSE (EGP)": 1007782.7536,
+      "Test R2": 0.7146,
+      "Test MdAPE": 0.2349
+    },
+    {
+      "Model": "Linear Regression",
+      "CV MAE (EGP)": 422511.7842,
+      "MAE std": 9048.4991,
+      "CV RMSE (EGP)": 983233.4601,
+      "CV R2": 0.7098,
+      "CV MdAPE": 0.2838,
+      "Fit time (s)": 0.2388,
+      "Test MAE (EGP)": 396764.4732,
+      "Test RMSE (EGP)": 983684.008,
+      "Test R2": 0.7281,
+      "Test MdAPE": 0.2759
+    },
+    {
+      "Model": "Dummy (median)",
+      "CV MAE (EGP)": 929429.9302,
+      "MAE std": 17582.1019,
+      "CV RMSE (EGP)": 1920617.437,
+      "CV R2": -0.1008,
+      "CV MdAPE": 0.6525,
+      "Fit time (s)": 0.1194,
+      "Test MAE (EGP)": 943539.6774,
+      "Test RMSE (EGP)": 1976523.792,
+      "Test R2": -0.0978,
+      "Test MdAPE": 0.65
+    }
+  ],
+  "tuned_params": {
+    "Random Forest (log price, tuned)": {
+      "n_estimators": 100,
+      "min_samples_leaf": 1,
+      "max_features": 1.0,
+      "max_depth": 16
+    },
+    "Gradient Boosting (log price, tuned)": {
+      "subsample": 0.7,
+      "n_estimators": 300,
+      "max_depth": 6,
+      "learning_rate": 0.2
+    }
+  },
+  "business": {
+    "rule_of_thumb_mae": 372819.5743252791,
+    "model_mae": 213289.73894705428,
+    "rule_of_thumb_typical_error_egp": 95000.0,
+    "model_typical_error_egp": 57834.96323204343,
+    "cars_per_month": 50,
+    "loss_share": 0.1,
+    "price_per_month": 3000,
+    "monthly_value": 185825.18383978284
+  },
+  "decision_log": [
+    {
+      "Issue found": "Duplicate listing_id",
+      "Evidence": "0 repeated ids",
+      "Decision": "Dropped duplicates",
+      "Why": "Same ad scraped twice",
+      "Effect": "-0 rows"
+    },
+    {
+      "Issue found": "Impossible values",
+      "Evidence": "price<=0, km<0 or >1M, year outside 1950-2027",
+      "Decision": "Dropped rows",
+      "Why": "Data errors",
+      "Effect": "-5 rows"
+    },
+    {
+      "Issue found": "Placeholder prices < EGP 20,000",
+      "Evidence": "8 rows",
+      "Decision": "Dropped rows",
+      "Why": "Not real prices; would distort the model",
+      "Effect": "-8 rows"
+    },
+    {
+      "Issue found": "Extreme prices and km (IQR)",
+      "Evidence": "209 price, 542 km outliers",
+      "Decision": "Kept",
+      "Why": "Luxury and old cars are real and valuable",
+      "Effect": "No rows lost"
+    },
+    {
+      "Issue found": "'Not specified' labels",
+      "Evidence": "{'body_type': 46.5, 'exterior_color': 46.3, 'payment_options': 72.4}",
+      "Decision": "Kept as own category",
+      "Why": "Seller silence is information",
+      "Effect": "No rows lost"
+    },
+    {
+      "Issue found": "Skewed target",
+      "Evidence": "skew 5.04",
+      "Decision": "Test a log-price target",
+      "Why": "Stabilises errors across cheap and expensive cars",
+      "Effect": "Better relative accuracy"
+    },
+    {
+      "Issue found": "listing_id, url, source",
+      "Evidence": "Unique per row / constant",
+      "Decision": "Dropped",
+      "Why": "No meaning; the model would memorise IDs",
+      "Effect": "None"
+    },
+    {
+      "Issue found": "age",
+      "Evidence": "Copy of year",
+      "Decision": "Dropped",
+      "Why": "Redundant",
+      "Effect": "None"
+    },
+    {
+      "Issue found": "High-cardinality model",
+      "Evidence": "1313 levels",
+      "Decision": "OneHotEncoder(min_frequency=10)",
+      "Why": "Rare levels group together; fewer noisy columns",
+      "Effect": "Less overfitting"
+    },
+    {
+      "Issue found": "Inconsistent labels",
+      "Evidence": "labels merged: {'model': 48}",
+      "Decision": "Merged case and space variants",
+      "Why": "'ATECA' and 'Ateca' are the same model",
+      "Effect": "Fewer duplicate categories"
+    }
+  ]
+}
